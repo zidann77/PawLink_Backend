@@ -9,7 +9,12 @@
   <ItemGroup>
     <Folder Include="Identity\" />
     <Folder Include="Sql\" />
-    <Folder Include="Presistence\" />
+    <Folder Include="Persistence\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PawLink.Application\PawLink.Application.csproj" />
+    <ProjectReference Include="..\PawLink.Domain\PawLink.Domain.csproj" />
   </ItemGroup>
 
   <ItemGroup>

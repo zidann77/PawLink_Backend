@@ -11,6 +11,11 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\PawLink.Application\PawLink.Application.csproj" />
+    <ProjectReference Include="..\PawLink.Infrastructure\PawLink.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Folder Include="Controllers\" />
     <Folder Include="Middleware\" />
   </ItemGroup>
