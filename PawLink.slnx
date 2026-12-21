@@ -5,4 +5,7 @@
     <Project Path="PawLink.Domain/PawLink.Domain.csproj" />
     <Project Path="PawLink.Infrastructure/PawLink.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/src/Database/">
+    <File Path="../../../OneDrive - Balqa Applied University/Desktop/PawLink/PawLinkSchema.sql" />
+  </Folder>
 </Solution>
